@@ -932,7 +932,7 @@ __metadata:
     ajv-errors: "npm:^3.0.0"
     commander: "npm:^14.0.3"
     jest: "npm:^30.5.2"
-    js-yaml: "npm:^4.1.0"
+    js-yaml: "npm:^5.5.1"
     omd-schema-component-v1.0.0: "npm:@test-org-th/omd-schema-component@1.0.0"
     omd-schema-component-v1.1.0: "npm:@test-org-th/omd-schema-component@1.1.0"
     omd-schema-component-v1.1.1: "npm:@test-org-th/omd-schema-component@1.1.1"
@@ -949,6 +949,7 @@ __metadata:
     omd-schema-component-v1.4.3: "npm:@test-org-th/omd-schema-component@1.4.3"
     omd-schema-component-v1.4.4: "npm:@test-org-th/omd-schema-component@1.4.4"
     omd-schema-component-v1.4.5: "npm:@test-org-th/omd-schema-component@1.4.5"
+    omd-schema-component-v1.5.0: "npm:@test-org-th/omd-schema-component@1.5.0"
     omd-schema-service-v1.0.0: "npm:@test-org-th/omd-schema-service@1.0.0"
     omd-schema-service-v1.1.0: "npm:@test-org-th/omd-schema-service@1.1.0"
     omd-schema-service-v1.2.0: "npm:@test-org-th/omd-schema-service@1.2.0"
@@ -1335,10 +1336,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"argparse@npm:^2.0.1":
-  version: 2.0.1
-  resolution: "argparse@npm:2.0.1"
-  checksum: 10c0/c5640c2d89045371c7cedd6a70212a04e360fd34d6edeae32f6952c63949e3525ea77dbec0289d8213a99bbaeab5abfa860b5c12cf88a2e6cf8106e90dd27a7e
+"argparse@npm:^3.0.3":
+  version: 3.0.4
+  resolution: "argparse@npm:3.0.4"
+  checksum: 10c0/845346e39e677b46f8558cece7c8dad1f7045f8b86af33356d8565b26a16940bf770a14a51d6da40ce76554a141e0e95b514d055d1da17a2f1b42df7d523fa0f
   languageName: node
   linkType: hard
 
@@ -2545,14 +2546,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:^4.1.0":
-  version: 4.3.2
-  resolution: "js-yaml@npm:4.3.2"
+"js-yaml@npm:^5.5.1":
+  version: 5.5.1
+  resolution: "js-yaml@npm:5.5.1"
   dependencies:
-    argparse: "npm:^2.0.1"
+    argparse: "npm:^3.0.3"
   bin:
-    js-yaml: bin/js-yaml.js
-  checksum: 10c0/dedd34c2e8fef1d504687f1bc94ed0ee1311a1f78770fa2800352c6d59c635ccf555009d74e9afe529ae62199da2b1ccef30e53dc84dcd8d2d8187c22574bc97
+    js-yaml: bin/js-yaml.mjs
+  checksum: 10c0/bfbb271056717cbdea2a49a2be9ea3bb427cc92c75848bf7982d64c59982f9355c8dae4b40b32ef475c6ae6f35d7e5383719ac8075d39e48d99e97c2ebc72a84
   languageName: node
   linkType: hard
 
@@ -2922,6 +2923,13 @@ __metadata:
   version: 1.4.5
   resolution: "@test-org-th/omd-schema-component@npm:1.4.5"
   checksum: 10c0/42bcabed529765e136fc32ab8917372f5c9a8ec245c80b0d0957df7232b134ffd297991fc6180f0dbee30c82fcdcfe5f681f5f66573576bdb5c33882447b7306
+  languageName: node
+  linkType: hard
+
+"omd-schema-component-v1.5.0@npm:@test-org-th/omd-schema-component@1.5.0":
+  version: 1.5.0
+  resolution: "@test-org-th/omd-schema-component@npm:1.5.0"
+  checksum: 10c0/8cfb58039b1c14eb1ddb0161cd1666db42a90cebaef4c1ae9af618b1c3ae3018e15108e155e7c02bc315a0c66e40548ec5e0656519136c42496f7415a955f082
   languageName: node
   linkType: hard
 
