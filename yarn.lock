@@ -949,6 +949,7 @@ __metadata:
     omd-schema-component-v1.4.3: "npm:@test-org-th/omd-schema-component@1.4.3"
     omd-schema-component-v1.4.4: "npm:@test-org-th/omd-schema-component@1.4.4"
     omd-schema-component-v1.4.5: "npm:@test-org-th/omd-schema-component@1.4.5"
+    omd-schema-component-v1.5.0: "npm:@test-org-th/omd-schema-component@1.5.0"
     omd-schema-service-v1.0.0: "npm:@test-org-th/omd-schema-service@1.0.0"
     omd-schema-service-v1.1.0: "npm:@test-org-th/omd-schema-service@1.1.0"
     omd-schema-service-v1.2.0: "npm:@test-org-th/omd-schema-service@1.2.0"
@@ -1259,14 +1260,14 @@ __metadata:
   linkType: hard
 
 "ajv@npm:^8.17.1":
-  version: 8.20.0
-  resolution: "ajv@npm:8.20.0"
+  version: 8.21.0
+  resolution: "ajv@npm:8.21.0"
   dependencies:
-    fast-deep-equal: "npm:^3.1.3"
+    fast-deep-equal: "npm:^3.1.5"
     fast-uri: "npm:^3.0.1"
     json-schema-traverse: "npm:^1.0.0"
     require-from-string: "npm:^2.0.2"
-  checksum: 10c0/5df9a1c8f83863cde1bd3a9ddb426f599718f88e3dc9153616c79fb28e0be455335830d7f21d745576519f057b371352daa31047b6a33d7036fe08777d60cf2a
+  checksum: 10c0/68f002fe4fad6d1f253c31f8f94a6befa9cb9b2e4e7559bf38531de9156a5355e5ec2f148cb9206a250a63483a1609c651ba370abb54a2e0b720db39e4638178
   languageName: node
   linkType: hard
 
@@ -1796,10 +1797,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-deep-equal@npm:^3.1.3":
-  version: 3.1.3
-  resolution: "fast-deep-equal@npm:3.1.3"
-  checksum: 10c0/40dedc862eb8992c54579c66d914635afbec43350afbbe991235fdcb4e3a8d5af1b23ae7e79bef7d4882d0ecee06c3197488026998fb19f72dc95acff1d1b1d0
+"fast-deep-equal@npm:^3.1.5":
+  version: 3.1.5
+  resolution: "fast-deep-equal@npm:3.1.5"
+  checksum: 10c0/00c3f4aac5883386a50dc79b4a1a9dcb7696ef20f7fc3071790355734d16e17256dc15c650da03f030bea79904b81591b9625f0e23f5c7fe7d513b542e4d899b
   languageName: node
   linkType: hard
 
@@ -2922,6 +2923,13 @@ __metadata:
   version: 1.4.5
   resolution: "@test-org-th/omd-schema-component@npm:1.4.5"
   checksum: 10c0/42bcabed529765e136fc32ab8917372f5c9a8ec245c80b0d0957df7232b134ffd297991fc6180f0dbee30c82fcdcfe5f681f5f66573576bdb5c33882447b7306
+  languageName: node
+  linkType: hard
+
+"omd-schema-component-v1.5.0@npm:@test-org-th/omd-schema-component@1.5.0":
+  version: 1.5.0
+  resolution: "@test-org-th/omd-schema-component@npm:1.5.0"
+  checksum: 10c0/8cfb58039b1c14eb1ddb0161cd1666db42a90cebaef4c1ae9af618b1c3ae3018e15108e155e7c02bc315a0c66e40548ec5e0656519136c42496f7415a955f082
   languageName: node
   linkType: hard
 
